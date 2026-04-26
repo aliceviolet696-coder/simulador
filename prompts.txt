@@ -1,0 +1,15 @@
+Actúa como diseñador UI/UX profesional y mejora el diseño de un simulador de crédito usando HTML y CSS sin cambiar los IDs.
+
+Dale un estilo empresarial moderno como un banco real, usando colores elegantes (azul oscuro, blanco y acentos en dorado o celeste).
+
+Mejora botones con efectos hover, sombras, bordes redondeados y transiciones suaves.
+
+Haz que el diseño sea responsive para que funcione en celular y computadora.
+
+Mejora inputs con estilos modernos, focus effects y espaciado adecuado.
+
+Centra el contenido y usa un contenedor con sombra tipo tarjeta.
+
+Agrega tipografía moderna y mejora jerarquía visual (títulos, subtítulos, textos).
+
+Haz que el estado del crédito aprobado sea verde y rechazado rojo con estilos llamativos.
